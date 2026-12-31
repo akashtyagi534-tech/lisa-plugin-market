@@ -8,7 +8,9 @@
       "version": "1.0.0",
       "category": "offline",
       "summary": "Local call pick/cut triggers without network",
-      "skillIds": ["offline-call-control"],
+      "skillIds": [
+        "offline-call-control"
+      ],
       "sha256": "0f6cd1b47dcd893625c003f9d6c3b16c062665015a475ba7d1209ffcdda86c04",
       "verified": true
     },
@@ -18,8 +20,22 @@
       "version": "1.0.0",
       "category": "voice",
       "summary": "Short, natural Hinglish TTS phrasing rules",
-      "skillIds": ["hinglish-companion"],
+      "skillIds": [
+        "hinglish-companion"
+      ],
       "sha256": "a92b7899a8d82eb5cf5395fd4f6a46d3dc1f4daadfcea5526b64354526e882ea",
+      "verified": true
+    },
+    {
+      "id": "pack-study-mentor",
+      "name": "Study Mentor Pack",
+      "version": "1.0.0",
+      "category": "study",
+      "summary": "Calm voice preset and guided study prompt skill",
+      "skillIds": [
+        "study-mode"
+      ],
+      "sha256": "cf726ad0431a52703bd3162410df3b67500c22cddb853f617440d28e5ab29e36",
       "verified": true
     }
   ]
