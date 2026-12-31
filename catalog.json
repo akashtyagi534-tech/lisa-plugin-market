@@ -37,6 +37,68 @@
       ],
       "sha256": "cf726ad0431a52703bd3162410df3b67500c22cddb853f617440d28e5ab29e36",
       "verified": true
+    },
+    {
+      "id": "dad_joke",
+      "name": "Dad Joke",
+      "version": "1.0.0",
+      "category": "fun",
+      "summary": "Tell a random dad joke (fetched from a free public API).",
+      "skillIds": [],
+      "sha256": "082c0fbd36c520c48800336f786c9fcca2c19c9359bf308400690eff977400d0",
+      "verified": true
+    },
+    {
+      "id": "dice_and_coin",
+      "name": "Dice & Coin",
+      "version": "1.0.0",
+      "category": "fun",
+      "summary": "Fun randomizers — roll dice and flip a coin.",
+      "skillIds": [],
+      "sha256": "e1824b1421686a1adc0f2b90bbf765ebaaba4ddc2b825ed9a3a660d359ffd4a0",
+      "verified": true
+    },
+    {
+      "id": "emi_calculator",
+      "name": "EMI Calculator",
+      "version": "1.0.0",
+      "category": "finance",
+      "summary": "Loan EMI and compound-interest calculators.",
+      "skillIds": [],
+      "sha256": "ddfade518d07fad9779e7c7fee5b5a8fa5bb754fdcc4e0291ed862035e943fe0",
+      "verified": true
+    },
+    {
+      "id": "password_generator",
+      "name": "Password Generator",
+      "version": "1.0.0",
+      "category": "security",
+      "summary": "Create strong random passwords and memorable passphrases.",
+      "skillIds": [
+        "password_generator"
+      ],
+      "sha256": "28d479a9b7151ca3d9939879fa1f71613d1e4242de4813a6b6b84ddc4215ef3d",
+      "verified": true
+    },
+    {
+      "id": "text_toolkit",
+      "name": "Text Toolkit",
+      "version": "1.0.0",
+      "category": "text",
+      "summary": "Text utilities: word/char count, case change, base64 encode/decode.",
+      "skillIds": [],
+      "sha256": "819d662528dcf791a000a072cd370784d1547d84d39e7fc74996ab26e078eee1",
+      "verified": true
+    },
+    {
+      "id": "unit_converter",
+      "name": "Unit Converter",
+      "version": "1.0.0",
+      "category": "utility",
+      "summary": "Convert length, weight and temperature units.",
+      "skillIds": [],
+      "sha256": "e5871c80a3bfda8ee284f45f0d8e0e9997ad62b4e1a57bed8fc60a0f5c90658b",
+      "verified": true
     }
   ]
 }

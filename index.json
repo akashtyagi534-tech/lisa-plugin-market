@@ -1,0 +1,173 @@
+{
+  "repo": "akashtyagi534-tech/lisa-plugin-market",
+  "branch": "main",
+  "catalog": "catalog.json",
+  "updated": "2026-12-31",
+  "plugins": [
+    {
+      "id": "pack-call-guard",
+      "name": "Offline Call Guard",
+      "version": "1.0.0",
+      "category": "offline",
+      "source": "core",
+      "sha256": "0f6cd1b47dcd893625c003f9d6c3b16c062665015a475ba7d1209ffcdda86c04",
+      "files": []
+    },
+    {
+      "id": "pack-hinglish-voice",
+      "name": "Hinglish Voice Pack",
+      "version": "1.0.0",
+      "category": "voice",
+      "source": "core",
+      "sha256": "a92b7899a8d82eb5cf5395fd4f6a46d3dc1f4daadfcea5526b64354526e882ea",
+      "files": []
+    },
+    {
+      "id": "pack-study-mentor",
+      "name": "Study Mentor Pack",
+      "version": "1.0.0",
+      "category": "study",
+      "source": "core",
+      "sha256": "cf726ad0431a52703bd3162410df3b67500c22cddb853f617440d28e5ab29e36",
+      "files": []
+    },
+    {
+      "id": "dad_joke",
+      "name": "Dad Joke",
+      "version": "1.0.0",
+      "category": "fun",
+      "source": "plugin-marketplace",
+      "author": "Lisa",
+      "path": "plugins/dad_joke.py",
+      "sha256": "082c0fbd36c520c48800336f786c9fcca2c19c9359bf308400690eff977400d0",
+      "fileSha256": "e65ec0a885c3c874cdcd5ccb160da3f755ec39dff9172722f30b0f9c35792bf7",
+      "tools": [
+        "random_dad_joke"
+      ]
+    },
+    {
+      "id": "dice_and_coin",
+      "name": "Dice & Coin",
+      "version": "1.0.0",
+      "category": "fun",
+      "source": "plugin-marketplace",
+      "author": "Lisa",
+      "path": "plugins/dice_and_coin.py",
+      "sha256": "e1824b1421686a1adc0f2b90bbf765ebaaba4ddc2b825ed9a3a660d359ffd4a0",
+      "fileSha256": "ef1c07b7df47da4eaafa0c371f52fc57b2606e55d60936a8edaf75e676fe088b",
+      "tools": [
+        "roll_dice",
+        "flip_coin"
+      ]
+    },
+    {
+      "id": "emi_calculator",
+      "name": "EMI Calculator",
+      "version": "1.0.0",
+      "category": "finance",
+      "source": "plugin-marketplace",
+      "author": "Lisa",
+      "path": "plugins/emi_calculator.py",
+      "sha256": "ddfade518d07fad9779e7c7fee5b5a8fa5bb754fdcc4e0291ed862035e943fe0",
+      "fileSha256": "31cb6ead0a28b266c782698da92d653677730235e8f9eda88105db70aedee7c7",
+      "tools": [
+        "loan_emi",
+        "compound_interest"
+      ]
+    },
+    {
+      "id": "password_generator",
+      "name": "Password Generator",
+      "version": "1.0.0",
+      "category": "security",
+      "source": "plugin-marketplace",
+      "author": "Lisa",
+      "path": "plugins/password_generator.py",
+      "sha256": "28d479a9b7151ca3d9939879fa1f71613d1e4242de4813a6b6b84ddc4215ef3d",
+      "fileSha256": "6559c4861bb44efafabcc94861a306fe5eaa91bb490b52e55dd0b8ecfa067942",
+      "tools": [
+        "generate_password",
+        "generate_passphrase"
+      ]
+    },
+    {
+      "id": "text_toolkit",
+      "name": "Text Toolkit",
+      "version": "1.0.0",
+      "category": "text",
+      "source": "plugin-marketplace",
+      "author": "Lisa",
+      "path": "plugins/text_toolkit.py",
+      "sha256": "819d662528dcf791a000a072cd370784d1547d84d39e7fc74996ab26e078eee1",
+      "fileSha256": "57c34fd9fa42ea5ca7977d56355dd67cef9df68bbc77a9b8b172519ecb7a2202",
+      "tools": [
+        "text_stats",
+        "change_case",
+        "base64_encode",
+        "base64_decode"
+      ]
+    },
+    {
+      "id": "unit_converter",
+      "name": "Unit Converter",
+      "version": "1.0.0",
+      "category": "utility",
+      "source": "plugin-marketplace",
+      "author": "Lisa",
+      "path": "plugins/unit_converter.py",
+      "sha256": "e5871c80a3bfda8ee284f45f0d8e0e9997ad62b4e1a57bed8fc60a0f5c90658b",
+      "fileSha256": "46704015a75d4df9bb264e355330a48f05ece6118ce628fec01fa6800e3782f9",
+      "tools": [
+        "convert_length",
+        "convert_weight",
+        "convert_temperature"
+      ]
+    }
+  ],
+  "fileHashes": {
+    ".gitignore": {
+      "sha256": "60c9bdd905fcf45ac485c680d32e9773962cf061b6f041dcddd033911558a672",
+      "bytes": 29
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "f754d205349f52c387f4f1be8d62d6a9adc9c7e97b4db5b8df7190bcf33586e0",
+      "bytes": 1395
+    },
+    "LICENSE": {
+      "sha256": "9de261562c374953edcedf1bbb04ba4a9c5416e8fb3b95c04c5ff943c49ed52f",
+      "bytes": 1112
+    },
+    "README.md": {
+      "sha256": "5b6e3e2e2a806dc5003362fc601ed35161b4daa8d6168df7bfc75d87d9502b3f",
+      "bytes": 3841
+    },
+    "catalog.json": {
+      "sha256": "90d84b0b8086deaf0ded06595f49facc67625121cbc3c0c3cb627d154d3399f5",
+      "bytes": 3173
+    },
+    "plugins/dad_joke.py": {
+      "sha256": "e65ec0a885c3c874cdcd5ccb160da3f755ec39dff9172722f30b0f9c35792bf7",
+      "bytes": 1157
+    },
+    "plugins/dice_and_coin.py": {
+      "sha256": "ef1c07b7df47da4eaafa0c371f52fc57b2606e55d60936a8edaf75e676fe088b",
+      "bytes": 1539
+    },
+    "plugins/emi_calculator.py": {
+      "sha256": "31cb6ead0a28b266c782698da92d653677730235e8f9eda88105db70aedee7c7",
+      "bytes": 2612
+    },
+    "plugins/password_generator.py": {
+      "sha256": "6559c4861bb44efafabcc94861a306fe5eaa91bb490b52e55dd0b8ecfa067942",
+      "bytes": 2163
+    },
+    "plugins/text_toolkit.py": {
+      "sha256": "57c34fd9fa42ea5ca7977d56355dd67cef9df68bbc77a9b8b172519ecb7a2202",
+      "bytes": 2912
+    },
+    "plugins/unit_converter.py": {
+      "sha256": "46704015a75d4df9bb264e355330a48f05ece6118ce628fec01fa6800e3782f9",
+      "bytes": 3968
+    }
+  }
+}
