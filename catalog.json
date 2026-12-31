@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31",
+  "plugins": [
+    {
+      "id": "pack-call-guard",
+      "name": "Offline Call Guard",
+      "version": "1.0.0",
+      "category": "offline",
+      "summary": "Local call pick/cut triggers without network",
+      "skillIds": ["offline-call-control"],
+      "sha256": "0f6cd1b47dcd893625c003f9d6c3b16c062665015a475ba7d1209ffcdda86c04",
+      "verified": true
+    },
+    {
+      "id": "pack-hinglish-voice",
+      "name": "Hinglish Voice Pack",
+      "version": "1.0.0",
+      "category": "voice",
+      "summary": "Short, natural Hinglish TTS phrasing rules",
+      "skillIds": ["hinglish-companion"],
+      "sha256": "a92b7899a8d82eb5cf5395fd4f6a46d3dc1f4daadfcea5526b64354526e882ea",
+      "verified": true
+    }
+  ]
+}
